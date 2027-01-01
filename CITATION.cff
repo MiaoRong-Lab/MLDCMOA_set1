@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this MATLAB implementation, please cite the associated article."
+title: "MLDCMOA_set1"
+type: software
+authors:
+  - family-names: Rong
+    given-names: Miao
+  - family-names: Hu
+    given-names: Na
+  - family-names: Gong
+    given-names: Dunwei
+  - family-names: Jin
+    given-names: Yaochu
+repository-code: "https://github.com/MiaoRong-Lab/MLDCMOA_set1"
+keywords:
+  - MATLAB
+  - dynamic constrained multiobjective optimization
+  - Lagrangian duality
+preferred-citation:
+  type: article
+  title: "A Multiregional Lagrangian-Dual-Based Algorithm for Dynamic Constrained Multiobjective Optimization"
+  authors:
+    - family-names: Rong
+      given-names: Miao
+    - family-names: Hu
+      given-names: Na
+    - family-names: Gong
+      given-names: Dunwei
+    - family-names: Jin
+      given-names: Yaochu
+  journal: "Science China Information Sciences"
+  volume: 69
+  issue: 12
+  start: 222201
+  year: 2026
+  doi: "10.1007/s11432-025-5093-x"
